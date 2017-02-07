@@ -9,6 +9,7 @@ Conservative garbage collection often does not require any special support from 
 * [Garbage collection in an Uncooperative Environment](https://www.hboehm.info/spe_gc_paper/preprint.ps)
 * [Phases](http://www.hboehm.info/gc/gcdescr.html)
 * [Garbage collector compteur de référence pour C++. Pourrait être un bon point de départ](http://www.devx.com/assets/sourcecode/9928.pdf)
+* [Conservative Garbage Collection for C](http://www.ssw.uni-linz.ac.at/Teaching/Lectures/Sem/2005/Reports/Hoeglinger.pdf)
 
 ## Metronome
 * [info sur Metronome, un GC temps réel pour java](http://researcher.watson.ibm.com/researcher/view_group_subpage.php?id=209)
